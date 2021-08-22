@@ -1,0 +1,50 @@
+ 0 400   1   ' coding: utf-8
+ 1 400   0   ' Enumerate all styles: 1 .. 12
+ 0 400   1   
+ 2 400   1   ' comment=1
+ 1 411   1   
+ 1 411   0   ' whitespace=1
+ 0 408   0 | 	' w
+ 1 401   1   
+ 0 510   1   ' number=1
+ 0 310   0   47
+ 0 410   1   54.3445612e6
+ 1 411   1   &B01111100
+ 1 400   0   &O1163
+ 0 400   0   &H_E635_9A60
+ 1 400   0   
+ 0 500   1   ' keyword=2
+ 0 310   1   string
+ 2 310   1   
+ 2 400   0   ' double-quoted-string=5
+ 1 400   0   "str"
+ 1 402   0   "_"c
+ 0 400   0   
+ 0 301   1   ' preprocessor=6
+ 0 500   1   #Const preproc = False
+ 2 401   0   
+ 1 310   1   ' operator=6
+ 1 400   0   - 1
+ 1 301   1   
+ 2 410   0   ' identifier=6
+ 0 410   1   identifier = 8
+ 2 400   1   ' non-ASCII
+ 0 401   1   π_is_pi_ω = 3.34
+ 1 300   1   ' vb may add a type character like $ to vbscript identifiers; doesn't have this
+ 0 411   0   identifier$ = "s"
+ 1 410   1   
+ 0 501   0   ' date=7
+ 0 301   0   d=#06/10/2003#
+ 0 400   0   
+ 1 310   1   ' unclosed-string=9
+ 1 400   1   " unclosed
+ 2 411   0   
+ 1 401   1   ' keyword2=30
+ 1 500   1   key2
+ 1 400   1   
+ 1 310   1   ' keyword3=21
+ 1 510   1   key3
+ 1 400   0   
+ 1 400   1   ' keyword4=12
+ 1 400   1   key4
+ 1 300   1   
